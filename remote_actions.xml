@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<remote-actions version="1.2">
+    <action
+        id="wallflip_jump"
+        label="@string/remote_jump_label"
+        priority="1"
+        trigger_key="BUTTON_A"
+        repeatable="false">
+        <preference name="gesture" value="click" />
+        <preference name="button_only" value="true" />
+        <preference name="motion_only" value="false" />
+    </action>
+</remote-actions>
